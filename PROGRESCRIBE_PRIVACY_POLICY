@@ -1,0 +1,107 @@
+PROGRESCRIBE PRIVACY POLICY
+25 December 2026
+
+IN SHORT
+
+Aurekay makes Progrescribe. You don’t need an account. Your entries and photos are saved
+on your device. We don’t run a journal server, upload your journal or send your writing
+or pictures to advertisers.
+
+On Android you can choose to watch a Google ad to unlock a colour, a guided chapter, a
+Moments background, one of your own pictures as a background or extra Moments exports.
+The app can contact Google to check ad privacy choices even if you never watch an ad.
+
+WHAT STAYS ON YOUR DEVICE
+
+Your writing, moods, goals, priorities, habits, prompt packs, photos, reminders,
+preferences, guided reflections, unlocked items and the start times of 24-hour unlocks
+are saved in a private SQLite database. We don’t keep a copy. The database has no
+separate encryption or password. Protect the device with your screen lock.
+
+Progrescribe requests that Android disable automatic backup. System backups and
+transfers can depend on your device and operating system. We can’t recover a lost
+journal.
+
+YOUR PHOTOS AND REMINDERS
+
+Take photo opens the camera and may ask for permission. Older Android versions may also
+ask for storage access. Choose photo opens the system picker. You decide which photos to
+attach. The app stores resized copies and thumbnails. Your camera or picker may also
+keep copies.
+
+A picture you add as a Moments background is not stored by the app. It stays in memory
+while Moments is open. The app deletes the temporary copy that Android makes when you
+choose it. If you unlock it, the app saves a fingerprint, a code calculated from the
+picture, so it can recognise the same picture later. The picture can’t be rebuilt from
+this code, and it stays on your device.
+
+The app asks about notifications when you enable a reminder. On Android it can
+reschedule your selected reminders after a restart. Notifications do not include journal
+text. You can disable reminders in Settings and change device permissions in system
+settings.
+
+WHAT YOU SHARE
+
+Creating a preview happens on your device. Save image writes a separate image to your
+pictures. Share image creates a temporary JPEG and opens the system share sheet. The
+exported image includes the visible words, photos and dates you choose. Check the
+preview first. A receiving app or person may keep or share the image under their own
+rules.
+
+Temporary share files are removed from the app’s cache on a local reset or checked for
+removal after 24 hours when the sharing service next starts or shares an image. Clearing
+the journal cannot delete external copies.
+
+OPTIONAL ADS ON ANDROID
+
+Google’s User Messaging Platform checks which privacy choices apply at launch when
+online and before an ad. The app asks Google to delay ad measurement. It calls the
+Mobile Ads SDK to initialise and load an ad only after you choose Watch ad and Google’s
+consent check permits an ad request.
+
+In the UK, the European Economic Area and Switzerland, Google’s form asks for your
+choice before your first ad. You can refuse and still use every free tool. If you
+refuse, Google may show a limited ad that isn’t personalised, or no ad may be available.
+You can change or withdraw your consent at any time in Settings → Ad privacy choices.
+
+Google’s services can receive your IP address, which can indicate your approximate
+location, device and account identifiers including the advertising ID, app interactions
+such as launches and ad views, and crash and performance data. Google and its partners
+may process this information in other countries for advertising, measurement,
+diagnostics and fraud prevention. Ads may be personalised where permitted. Google says
+its ads SDK encrypts data in transit.
+
+Progrescribe does not use your words, photos, moods or goals to target ads. It stores
+the selected unlock or its start time on this device after Google confirms a reward.
+Free tools still work offline. Settings → Ad privacy choices opens Google’s choices
+where available. You can also manage your advertising ID in Android settings.
+
+Google explains its use and retention of data at
+https://policies.google.com/technologies/partner-sites
+https://policies.google.com/privacy
+
+YOUR CHOICES AND DELETION
+
+Remove a photo from its journal entry or use Settings → Clear local data to delete
+journal records, preferences and any remaining unlock. Local deletion isn’t a guarantee
+of forensic erasure. An uninstall normally removes the app’s own files. Check your
+device for separate backups. A local reset does not erase Google’s records or reset
+Google’s consent settings.
+
+Google Play may provide crash and performance reports depending on your device and
+sharing settings. If you contact us, we use your message to help with the issue. We keep
+it only as long as needed to help or as required by law. Please don’t send private
+journal entries or photos.
+
+Depending on where you live you may have rights to access, correct or delete
+information, object to processing or complain to a regulator. In South Africa, see
+https://inforegulator.org.za/complaints/
+In the UK, see
+https://ico.org.uk/make-a-complaint/
+
+CONTACT AND CHANGES
+
+Contact Aurekay through the support address on Progrescribe’s store listing or, during
+private testing, the channel through which you received the build. If you believe a
+child has shared personal information with us, please contact us. We’ll update the date
+above if the policy changes.
